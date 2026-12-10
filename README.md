@@ -67,6 +67,3 @@
 
 4. **Настройте подключение к БД:**
    Укажите актуальные параметры подключения (`host`, `username`, `password`, `database`) в файлах `login.php`, `register.php` и `schedule.php`.
-
-5. **Запустите проект:**
-   Откройте в браузере `http://localhost/путь-к-папке/index.html`.
