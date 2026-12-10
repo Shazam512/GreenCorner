@@ -33,37 +33,3 @@
 ├── style.css           # Таблица стилей и адаптивная верстка
 └── fon/                # Директория с изображениями объектов и фоном
 ```
-
-## 🚀 Установка и запуск локально
-
-1. **Клонируйте репозиторий:**
-   ```bash
-   git clone https://github.com
-   ```
-
-2. **Настройте веб-сервер:**
-   Переместите файлы проекта в корневую директорию вашего локального сервера (например, `htdocs` в XAMPP, `www` в OpenServer или `/var/www/html`).
-
-3. **Создайте базу данных и таблицы:**
-   Выполните следующий SQL-запрос в вашей СУБД (например, через phpMyAdmin):
-   ```sql
-   CREATE DATABASE real_estate_db CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci;
-   USE real_estate_db;
-
-   CREATE TABLE users (
-       id INT AUTO_INCREMENT PRIMARY KEY,
-       name VARCHAR(100) NOT NULL,
-       email VARCHAR(150) NOT NULL UNIQUE,
-       password VARCHAR(255) NOT NULL,
-       created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP
-   );
-
-   CREATE TABLE consultations (
-       id INT AUTO_INCREMENT PRIMARY KEY,
-       consultation_date DATETIME NOT NULL,
-       created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP
-   );
-   ```
-
-4. **Настройте подключение к БД:**
-   Укажите актуальные параметры подключения (`host`, `username`, `password`, `database`) в файлах `login.php`, `register.php` и `schedule.php`.
